@@ -1,0 +1,11 @@
+{
+  "name": "fluid-crm",
+  "version": "1.0.0",
+  "description": "Update your Fluid CRM pipeline by telling Claude what happened: deals, contacts, companies, follow-up reminders and notes.",
+  "author": { "name": "Fluid CRM", "email": "hello@fluidcrm.io", "url": "https://fluidcrm.io" },
+  "homepage": "https://fluidcrm.io/ai-crm",
+  "repository": "https://github.com/Fluid-CRM/fluid-crm",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "pipeline", "deals", "contacts", "reminders", "mcp"],
+  "mcpServers": "./.mcp.json"
+}

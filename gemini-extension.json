@@ -1,0 +1,11 @@
+{
+  "name": "fluid-crm",
+  "version": "1.0.0",
+  "description": "Update your Fluid CRM pipeline by telling Gemini what happened.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "fluid-crm": {
+      "httpUrl": "https://mcp.fluidcrm.io/mcp"
+    }
+  }
+}

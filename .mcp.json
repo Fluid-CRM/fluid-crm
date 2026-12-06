@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fluid-crm": {
+      "type": "http",
+      "url": "https://mcp.fluidcrm.io/mcp"
+    }
+  }
+}

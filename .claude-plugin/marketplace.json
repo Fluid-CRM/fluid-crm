@@ -1,0 +1,15 @@
+{
+  "name": "fluid-crm",
+  "owner": { "name": "Fluid CRM", "email": "hello@fluidcrm.io" },
+  "metadata": { "description": "The official Fluid CRM plugin for Claude Code." },
+  "plugins": [
+    {
+      "name": "fluid-crm",
+      "source": "./",
+      "description": "Update your Fluid CRM pipeline by telling Claude what happened.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://fluidcrm.io/ai-crm"
+    }
+  ]
+}
