@@ -24,5 +24,6 @@
   "privacyPolicyUrl": "https://fluidcrm.io/privacy-policy",
   "displayName": "Fluid CRM",
   "supportUrl": "https://fluidcrm.io/faq",
-  "documentationUrl": "https://github.com/Fluid-CRM/fluid-crm#readme"
+  "documentationUrl": "https://github.com/Fluid-CRM/fluid-crm#readme",
+  "termsOfServiceUrl": "https://fluidcrm.io/legal/terms.html"
 }
