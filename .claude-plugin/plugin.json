@@ -21,5 +21,8 @@
   ],
   "mcpServers": "./.mcp.json",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://fluidcrm.io/privacy-policy"
+  "privacyPolicyUrl": "https://fluidcrm.io/privacy-policy",
+  "displayName": "Fluid CRM",
+  "supportUrl": "https://fluidcrm.io/faq",
+  "documentationUrl": "https://github.com/Fluid-CRM/fluid-crm#readme"
 }
