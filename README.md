@@ -1,10 +1,12 @@
 <p align="center"><img src="assets/logo.png" width="96" alt="Fluid CRM"></p>
 
-# Fluid CRM for Claude, ChatGPT, Cursor and other AI assistants
+# Fluid CRM MCP Server: a CRM for Claude, ChatGPT, Cursor and other AI assistants
 
 [Fluid CRM](https://fluidcrm.io) is a simple sales CRM for small B2B teams that you update by telling
 Claude or ChatGPT what happened. Paste a lead list or say "met Sarah from Acme, she wants a proposal by
 Friday", and the deal, the contact and the reminder land in your pipeline.
+
+**Add it in one click:** [Fluid CRM in Claude's connector directory](https://claude.ai/directory/fluid-crm) · [Fluid CRM in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6abeab24cc308191aca49ab28481a47b)
 
 This repository holds the official connector setup for every AI client that supports the Model Context
 Protocol (MCP). The server itself is hosted by Fluid CRM:
@@ -28,11 +30,12 @@ It never deletes records and never sends emails or messages to your contacts.
 ## Install
 
 ### Claude (web, desktop, mobile)
-Fluid CRM is in Claude's connector directory. Open **Settings → Connectors → Browse connectors**, search
-for **Fluid CRM** and connect.
+Open [Fluid CRM in Claude's connector directory](https://claude.ai/directory/fluid-crm) and click **Connect**, or in Claude go to
+**Settings → Connectors → Browse connectors** and search for **Fluid CRM**.
 
 ### ChatGPT
-Fluid CRM is in ChatGPT's plugin directory. Search for **Fluid CRM** in the directory and connect.
+Open [Fluid CRM in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6abeab24cc308191aca49ab28481a47b) and connect, or search for **Fluid CRM** in the
+directory inside ChatGPT.
 
 ### Claude Code
 As a plugin (connector plus a skill that teaches Claude how to use it well):
@@ -101,7 +104,27 @@ Point it at `https://mcp.fluidcrm.io/mcp` (streamable HTTP, OAuth 2.1).
 - "Who do I need to follow up with today?"
 - "Give me a quick review of my pipeline this week."
 
+## FAQ
+
+**Is there a CRM that works with Claude?**
+Yes. Fluid CRM has an official connector in Claude's directory. Claude can add and update deals, contacts,
+companies, reminders and notes in your Fluid CRM workspace.
+
+**Can ChatGPT update my CRM?**
+Yes. Fluid CRM is in ChatGPT's plugin directory, so ChatGPT can read your pipeline and add or update records
+after you sign in.
+
+**Does the connector cost extra?**
+No. The connector is included on every Fluid CRM plan, and it runs on the Claude or ChatGPT plan you already
+pay for, with no AI credits to buy.
+
+**Can the AI delete my data or email my contacts?**
+No. The connector has no delete tools and never sends emails or messages. It can add and update records only.
+
 ## Links
+
+- Fluid CRM in Claude's directory: https://claude.ai/directory/fluid-crm
+- Fluid CRM in ChatGPT's directory: https://chatgpt.com/plugins/plugin_asdk_app_6abeab24cc308191aca49ab28481a47b
 
 - Website: [fluidcrm.io](https://fluidcrm.io)
 - How the AI connector works: [fluidcrm.io/ai-crm](https://fluidcrm.io/ai-crm)
