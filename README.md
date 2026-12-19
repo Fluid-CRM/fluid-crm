@@ -2,6 +2,8 @@
 
 # Fluid CRM MCP Server: a CRM for Claude, ChatGPT, Cursor and other AI assistants
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/fluid-crm-fluid-crm-xekszc?v=e29a2faa89dbff1d1ec82d82c6d24c11)](https://m8ven.ai/mcp/fluid-crm-fluid-crm-xekszc?s=readme)
+
 [Fluid CRM](https://fluidcrm.io) is a simple sales CRM for small B2B teams that you update by telling
 Claude or ChatGPT what happened. Paste a lead list or say "met Sarah from Acme, she wants a proposal by
 Friday", and the deal, the contact and the reminder land in your pipeline.
