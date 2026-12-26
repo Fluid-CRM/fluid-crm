@@ -12,7 +12,7 @@
       "name": "fluid-crm",
       "source": "./plugins/fluid-crm",
       "description": "Update your Fluid CRM pipeline by telling Claude what happened.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity",
       "homepage": "https://fluidcrm.io/ai-crm"
     }

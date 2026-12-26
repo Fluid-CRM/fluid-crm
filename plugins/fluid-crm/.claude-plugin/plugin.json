@@ -1,6 +1,6 @@
 {
   "name": "fluid-crm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Update your Fluid CRM pipeline by telling Claude what happened: deals, contacts, companies, follow-up reminders and notes.",
   "author": {
     "name": "Fluid CRM",
@@ -19,7 +19,6 @@
     "reminders",
     "mcp"
   ],
-  "mcpServers": "./.mcp.json",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://fluidcrm.io/privacy-policy",
   "displayName": "Fluid CRM",
